@@ -1,9 +1,9 @@
-# AI-DLC Weekly Trend Report — 2026-11-23
+# AI-DLC Weekly Trend Report — 2026-11-30
 
 **Repository**: `blip-blip-blip/gh-ac-1`  
 **Period**: last 7 days  
 **Issues triaged**: 0  
-**PRs reviewed**: 0
+**PRs reviewed**: 1
 
 
 ## Issue Triage
@@ -11,7 +11,11 @@ _No issues triaged this week._
 
 
 ## PR Reviews
-_No PRs reviewed this week._
+
+- **PRs reviewed**: 1
+- **Auto-approved (no findings)**: 1
+- **Total findings**: 0
+- **Automated fix PRs opened**: 0
 
 
 ---
